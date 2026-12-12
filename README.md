@@ -1,16 +1,18 @@
-## Hi there 👋
+# Hi, I'm Mina Maged
 
-<!--
-**menamaged18/menamaged18** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Software Engineer building scalable backend systems and full-stack web applications with a focus on Clean Architecture, Domain-Driven Design, and reliable APIs.
 
-Here are some ideas to get you started:
+## What I'm Working On
+- Backend & full-stack engineering at **Innovera** (Spring Boot, Laravel, Redis, REST APIs)
+- Deepening system design, distributed caching, and multi-layered .NET / Spring architectures
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Tools & Stack
+- **Languages:** Java, C#, Python, TypeScript / JavaScript, C++
+- **Backend & Web:** Spring Boot, .NET, Laravel, Next.js, Angular, FastAPI, Django
+- **Databases & Infra:** PostgreSQL, MySQL, SQL Server, Redis, Docker, Git
+
+## Get in Touch
+- **Portfolio:** [mina-maged-portfolio.vercel.app](https://mina-maged-portfolio.vercel.app/)
+- **LinkedIn:** [linkedin.com/in/ai-mina-maged](https://www.linkedin.com/in/ai-mina-maged/)
+- **Email:** menamaged669@gmail.com
+- **Phone:** +201140240229
